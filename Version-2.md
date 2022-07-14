@@ -1,0 +1,1 @@
+This is the second major release in DinoBrowse. It is the current version of DinoBrowse. It mainly introduces the address bar and changes the algorithm. Version 2 is recommended for regular users who are not concerned about security. The security is not fully developed (equal to chrome's security).
