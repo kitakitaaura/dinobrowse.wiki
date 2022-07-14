@@ -237,9 +237,4 @@ After all these crazy `if` statements are done, we can change the address bar to
 
 Then that's it! The page has loaded!
 
-## The truth
-
-Even though this may seem like a lot, this is not the full picture. There are so many other parts in the whole thing. Plus these are only 3 files. But this is the main concept.
-
-
-So now you understand the logic and algorithms in DinoBrowse!
+So now you understand the basic logic and algorithms in DinoBrowse!
