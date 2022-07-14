@@ -1,0 +1,1 @@
+This wiki only focuses on DinoBrowse Pro
