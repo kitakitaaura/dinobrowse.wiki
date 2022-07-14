@@ -1,0 +1,1 @@
+DinoBrowse Lite is an alternative version of DinoBrowse designed for systems with a low amount of storage. We recommend at least 20 MB left, but 14 MB is the minimum.
