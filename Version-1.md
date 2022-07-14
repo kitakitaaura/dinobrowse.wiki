@@ -1,0 +1,1 @@
+Version 1 is the original major release for DinoBrowse. It introduces strong security features. You can [download v1.0.3](https://github.com/arjunj132/dinobrowse/archive/refs/tags/v1.0.3.zip) for strong security if you don't care about the address bar introduced in Version 2.0.0. There is no address bar in the v1.X.X series. It is very simple.
