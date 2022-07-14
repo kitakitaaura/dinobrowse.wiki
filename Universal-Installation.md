@@ -21,4 +21,4 @@ So now that we installed the dependencies, let's run it! Use this command:
 npm start https://google.com
 ```
 
-Then type some JS (only if you want to test out something - otherwise leave blank) and click enter and the browser should come to you!
+Then after a second, the browser should load.
