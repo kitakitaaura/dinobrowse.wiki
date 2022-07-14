@@ -1,0 +1,1 @@
+DinoBrowse Pro is the original and best version of DinoBrowse. Powered by Node, this browser is designed to be an alternative to chrome.
